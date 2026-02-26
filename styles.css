@@ -1,0 +1,56 @@
+
+body{
+    background-color: rgb(19, 33, 96);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;   
+    margin: 0;      
+}
+
+.box{
+    background-color: rgb(175, 55, 55);
+    height: 500px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border-radius: 5%; 
+}
+
+.inner-box{
+    text-align: center;
+     
+}
+
+.img{
+    height: 250px;
+    width: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;   
+}
+
+.name{
+    margin-top: 10px;
+}
+
+
+button{
+    background-color: rgb(79, 44, 205);
+    margin: 0 10px;
+   
+    padding: 0 1px;
+    height: 50px;
+    width: 70px;
+    border: none;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+}
+
+button:hover{
+    background: linear-gradient(135deg, #8f94fb, #4e54c8);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+}
